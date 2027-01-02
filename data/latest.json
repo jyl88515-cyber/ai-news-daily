@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T10:40+08:00",
-  "window_start": "2026-12-29T00:00+08:00",
-  "window_end": "2027-01-01T00:00+08:00",
+  "generated_at": "2027-01-02T10:39+08:00",
+  "window_start": "2026-12-30T00:00+08:00",
+  "window_end": "2027-01-02T00:00+08:00",
   "category_labels": {
     "competitor_analysis": "竞品分析",
     "ai_health_product": "AI 医疗健康产品",
@@ -19,15 +19,37 @@
     "ai_health_gov_speech"
   ],
   "counts": {
-    "competitor_analysis": 28,
-    "ai_health_product": 56,
-    "ai_health_project": 0,
-    "ai_health_funding": 7,
+    "competitor_analysis": 25,
+    "ai_health_product": 48,
+    "ai_health_project": 2,
+    "ai_health_funding": 6,
     "ai_hospital_speech": 8,
-    "ai_health_gov_speech": 2
+    "ai_health_gov_speech": 1
   },
   "items": {
     "competitor_analysis": [
+      {
+        "id": "17bf5f624c85",
+        "title": "视频 | 钟南山院士：医生看的是病人 不是病 AI取代不了 - 搜狐网",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEaVB3eG5iT3VtODZrbjE1OW9qWG9EaVBjXzdwUmloNE1PbG80T2Frelc0bGNLQkJtaHFneUJrV1FOSWFtcFFpbTZWUkFINGtlMWdF?oc=5",
+        "summary": "视频 | 钟南山院士：医生看的是病人 不是病 AI取代不了 搜狐网",
+        "source": "GN·京东健康",
+        "lang": "zh",
+        "published": "2027-01-01T12:54+08:00",
+        "published_ts": 1798779299,
+        "category": "competitor_analysis"
+      },
+      {
+        "id": "344cfe930465",
+        "title": "报告首发|2026大健康行业AI品牌心智与GEO表现研究报告 - AgeClub",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SNDI0cnVBbUJyTDVxbzl3UEF2eUMzNzlmdDRWeFp4bGJfTXdZb2s1YmJNUWNUMHgwLU9PSl83UXcxRUZpREpoajNHODVUUzdyanZ1elBWUQ?oc=5",
+        "summary": "报告首发|2026大健康行业AI品牌心智与GEO表现研究报告 AgeClub",
+        "source": "GN·京东健康",
+        "lang": "zh",
+        "published": "2027-01-01T08:35+08:00",
+        "published_ts": 1798763741,
+        "category": "competitor_analysis"
+      },
       {
         "id": "080955a303fd",
         "title": "医学影像长程智能体测试基准发布 讯飞医疗参与制定行业标准 - 东方财富",
@@ -51,9 +73,9 @@
         "category": "competitor_analysis"
       },
       {
-        "id": "dd76394f00bf",
+        "id": "5cfcb755b9b6",
         "title": "医学影像长程智能体测试基准发布 讯飞医疗参与制定行业标准 - 搜狐网",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc1hESjI5dHJWRGxjZ3YxOC1mdFZwODNLZzdIbUdGRzZRdlV6QmlmRzlubkk0aGZacnlBTm9hWDlKLW5OT0JOa3VkUGdnMjAxQUk2UzVDcVl3WDM5UDhhSnJETHhNUWRkOVpzNHVSWm1ydXVtNVEzcE9jSlVWblgzaVEzck5mZ2xV?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Qck53em1GaTZuRVVlSGR0Z2JmdTU2LV85TXhUMzRtSVB3dUVSX1plZU5SN0labVpmRmk5V2tDOVFmcXk4NGp3NXFNN2hoLTBDZHc?oc=5",
         "summary": "医学影像长程智能体测试基准发布 讯飞医疗参与制定行业标准 搜狐网",
         "source": "GN·大模型医疗落地",
         "lang": "zh",
@@ -106,14 +128,14 @@
         "category": "competitor_analysis"
       },
       {
-        "id": "9f424a5d9c70",
-        "title": "老黄对医疗AI的判断，让京东健康干出了眉目！-yeeyi - yeeyi",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92R3ZEN1kxdjJJV25hMWtLa1dwTnVMeDZNTHFxNDZKWEh1Qy1oU3VPc3Y3UlUwbUVuWHFPN25IQktKb21HZmlFMGNvWV9EUVp4dnlLTnNB?oc=5",
-        "summary": "老黄对医疗AI的判断，让京东健康干出了眉目！-yeeyi yeeyi",
-        "source": "GN·医疗 AI 上市",
+        "id": "9d2540a82633",
+        "title": "腾讯全员信：减少层级，让核心业务站在AI 革命最前线|腾讯总办|WorkBuddy|AI 新业务|智能的普惠_新浪新闻 - 新浪网",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtU3BPa0QxMDd5c2RKSkFrbEdwOVZmSEtrS29sNkRMYjlEXzZCd2wyWDdwYXFFdEpVYThjRHJLTkZ6VTkzX1BDVWlaazR4RkpCeDBXbkR1c1Q5NkZUbGZGT3NWQQ?oc=5",
+        "summary": "腾讯全员信：减少层级，让核心业务站在AI 革命最前线|腾讯总办|WorkBuddy|AI 新业务|智能的普惠_新浪新闻 新浪网",
+        "source": "GN·腾讯健康",
         "lang": "zh",
-        "published": "2026-12-31T13:08+08:00",
-        "published_ts": 1798693707,
+        "published": "2026-12-31T13:29+08:00",
+        "published_ts": 1798694940,
         "category": "competitor_analysis"
       },
       {
@@ -128,17 +150,6 @@
         "category": "competitor_analysis"
       },
       {
-        "id": "3786bb5528bb",
-        "title": "走出屏幕，京东AI在真实世界扎根 - 新浪财经",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hUXhSdk9FQnNmT1lybGdTeWpQVkJCWHFiU2hSRng2Z2VoNkJ3N1V0TG5oN041ck5qaFgyTXNTQW9TNTBMMy1kcFBCaXZPUXltWGJ2ak8xYWVacWxHTUs4eGtqQ2h3YmhLM0l0RTRR?oc=5",
-        "summary": "走出屏幕，京东AI在真实世界扎根 新浪财经",
-        "source": "GN·京东健康",
-        "lang": "zh",
-        "published": "2026-12-30T19:37+08:00",
-        "published_ts": 1798630656,
-        "category": "competitor_analysis"
-      },
-      {
         "id": "8e859d0c64b4",
         "title": "蚂蚁阿福上线“育儿专区” 提供“AI育儿师”服务 - 新华网",
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nWjAyclNDTGJldWRQWklweU1KMWN0eURVdWxzWVpzR3JEWHpuTURBdmtCVG5UWWgtX1dRR042azhYazZTdWsyVW9Pem1IU0ZFaFU5enNSX1hkaGUweUtGR0I0T0V5b09rdGFxSUdGRVh6b0Q3WlYyZzd1S0M?oc=5",
@@ -147,17 +158,6 @@
         "lang": "zh",
         "published": "2026-12-30T16:42+08:00",
         "published_ts": 1798620172,
-        "category": "competitor_analysis"
-      },
-      {
-        "id": "ae87a31e834a",
-        "title": "AI医疗行业周报(12.22 - 12.29) : AI医疗新突破 - 搜狐网",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRkVmQUl3NHdzYmlNbjVjUUtwYVZuVERRNVJuSG9jMDZhSWNsRjB4MU9sUTl2cVp3ZG00VE5KRHFGclItSFQ2aXRDOURTX2pmd1lhUHFaNnJOQ2VEOVF2cEVWVG8tNjBWRHViUmhCWXFqSFMtZ3lOTDhZR2VNOVdGTlZhY2cwd2Zf?oc=5",
-        "summary": "AI医疗行业周报(12.22 - 12.29) : AI医疗新突破 搜狐网",
-        "source": "GN·讯飞医疗",
-        "lang": "zh",
-        "published": "2026-12-30T16:19+08:00",
-        "published_ts": 1798618740,
         "category": "competitor_analysis"
       },
       {
@@ -183,9 +183,9 @@
         "category": "competitor_analysis"
       },
       {
-        "id": "9a6c249b75e7",
+        "id": "55b690bd06e6",
         "title": "AI电子产品如何跨过“尝鲜期” - 北京日报",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZHAzb3o4WDB5RzBXM0RTSVFFdDh0ZXQtV2NxXzlrZWlXYnItRER5UHpSQTFGQzB1SDZnVUpKQlV2cU51enBHSTJraUU4MTdSQ1k4akpfd2lYRHBFb0N1Sndwd3NYeS04VWpwblpqS0ZvU3JPaXNpaEFJYWttRnZYU1VYZXNqNV9RMHZNLTNjX0g1eThYTHhIQ29LbG9TUXFEa2RFa0JGaXdYZzNPaGc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdGxMejFKRXZFaHA5NWdXWS0xTzJ6TkVuUjRZbEJEaFZKdVpLWVI4ZWlDV1FCNUljN2NzRm5aNzROVTlCTTVhalJzRW10czJFaUVhXzdrUlFTakwxZ3RJSmI2TGwwWXhfTk5hOE9JZzV2RFBoV1lRNThVcndIOXlqaw?oc=5",
         "summary": "AI电子产品如何跨过“尝鲜期” 北京日报",
         "source": "GN·京东健康",
         "lang": "zh",
@@ -202,17 +202,6 @@
         "lang": "zh",
         "published": "2026-12-29T21:21+08:00",
         "published_ts": 1798550483,
-        "category": "competitor_analysis"
-      },
-      {
-        "id": "897b6aa7798d",
-        "title": "AI赋能疾控！健康大数据助力慢病防控 - 腾讯新闻",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45UzhJR2FsU0JQV09oclpoSHd2ZGdXNktWT0lmbXIwNGNrZ0ZzcXN4UWNSQmx4eHEwLXZSeEJDcHFOdXRSS2EtX013RUlHVXBpSGw2WVln?oc=5",
-        "summary": "AI赋能疾控！健康大数据助力慢病防控 腾讯新闻",
-        "source": "GN·腾讯健康",
-        "lang": "zh",
-        "published": "2026-12-29T20:52+08:00",
-        "published_ts": 1798548763,
         "category": "competitor_analysis"
       },
       {
@@ -238,9 +227,9 @@
         "category": "competitor_analysis"
       },
       {
-        "id": "dee338e35566",
+        "id": "205594313a5a",
         "title": "腾讯投资的微医核心利润率仅0.7% AI医疗盈利难题待解 - 中华网",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0T2EwWHNOdDdpNlBBeV8yVi1PaGktUVcwNnctSU0yYjFLbUdBWmNvTGZtWDNTSkE2VjcyYU9OZDVyTG8xU2JKS284N1dtMElWY1M3anNtcjVqNXFKdEZSVWZ3S21xcnl0VDAxWGVtT2Y?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NdXc2RzcwNUhlNHBpTTE0MjlyWVh0eTlXRHZwOW4zUzBEMDhIMTFDbThPNDZsMXRVUF9OR25vdjhvOVpXOTVvWmY1VU52ODAtRXNOUkFlQmpGZ2ZlWmV0eUhuSXUyalZXOTBVeWpn?oc=5",
         "summary": "腾讯投资的微医核心利润率仅0.7% AI医疗盈利难题待解 中华网",
         "source": "GN·腾讯健康",
         "lang": "zh",
@@ -257,6 +246,17 @@
         "lang": "zh",
         "published": "2026-12-28T16:20+08:00",
         "published_ts": 1798446000,
+        "category": "competitor_analysis"
+      },
+      {
+        "id": "0d7abaf200ec",
+        "title": "AI赋能“三医”协同探寻医疗健康数字化新路径 - 腾讯新闻",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwLXdMM0dyUFN4NW5sYWRRRkhOa3NqNXRaQU1yaVlzZWliTDN2MEIxTU9aZ080NXZqMFgxc19IZUoyWUh6SWh2M0pBODN4aUVDMEZ6NUh3?oc=5",
+        "summary": "AI赋能“三医”协同探寻医疗健康数字化新路径 腾讯新闻",
+        "source": "GN·腾讯健康",
+        "lang": "zh",
+        "published": "2026-12-28T16:13+08:00",
+        "published_ts": 1798445590,
         "category": "competitor_analysis"
       },
       {
@@ -302,42 +302,108 @@
         "published": "2026-12-28T11:46+08:00",
         "published_ts": 1798429603,
         "category": "competitor_analysis"
-      },
-      {
-        "id": "dfe67a3fc7a0",
-        "title": "2025基因AI在生命科学中的价值报告300+份汇总解读 - 腾讯云",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96T3ZHcTlIb21NYWhQdmRWazZPNlpTbmxaUjlISVNpTTltQ3hmS0JUcXQzcHFhLWg5elZFWmg1bjNoTzF3R25DOGFJZUpOMW5LMVNSel9vek9XOHF5ZU8wcA?oc=5",
-        "summary": "2025基因AI在生命科学中的价值报告300+份汇总解读 腾讯云",
-        "source": "GN·腾讯健康",
-        "lang": "zh",
-        "published": "2026-12-26T09:09+08:00",
-        "published_ts": 1798247357,
-        "category": "competitor_analysis"
-      },
-      {
-        "id": "c329a084e2b9",
-        "title": "专题：2025年医疗健康行业状况报告：投融资、脑机接口、AI担忧 - 腾讯云",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9telhiaUgtelVfOGNmVHZQUk9EWlJXWWItVHJ6ZDdyWkpuVG9YbGRPZ3dNbjhzUUFyaEY4WXVRbFdTcWVtZTdWczBzS0ltbFRPQ2x2UVhaVWNLYzRqUkR3QTVFRUNna1dNVG9DZ1QxZ3l5Q1E?oc=5",
-        "summary": "专题：2025年医疗健康行业状况报告：投融资、脑机接口、AI担忧 腾讯云",
-        "source": "GN·腾讯健康",
-        "lang": "zh",
-        "published": "2026-12-26T01:48+08:00",
-        "published_ts": 1798220919,
-        "category": "competitor_analysis"
-      },
-      {
-        "id": "f45218f203fa",
-        "title": "针对网传“腾讯撤销优图实验室”一事，腾讯方面回应称，大模型技术快速发展，对AI研发效率和业务经营也提出了新的要求，优图实验室将进行组织调整，相关研究和业务将融入业务组织体系，进一步加强研究和产品协同效率，以实现更加健康的发展。公开资料显示，腾讯 - Webull",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93eXVCRGNzWWZ2aEc0WkRIWTNQNlM0bVlHekNfRV8yNERfWnAtMFVGNl92Ym5BcnQ2ajJFb2g5R0lTRVBrRF9sX0JfTm1TZUVGeF9JdDcwWTg?oc=5",
-        "summary": "针对网传“腾讯撤销优图实验室”一事，腾讯方面回应称，大模型技术快速发展，对AI研发效率和业务经营也提出了新的要求，优图实验室将进行组织调整，相关研究和业务将融入业务组织体系，进一步加强研究和产品协同效率，以实现更加健康的发展。公开资料显示，腾讯 Webull",
-        "source": "GN·腾讯健康",
-        "lang": "zh",
-        "published": "2026-12-25T23:18+08:00",
-        "published_ts": 1798211895,
-        "category": "competitor_analysis"
       }
     ],
     "ai_health_product": [
+      {
+        "id": "923667e62f82",
+        "title": "用数字检验2027年医疗AI的12项预测 - Pasquale Pillitteri",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMmd3WFF5dnBsTERWb1VKbDVSOWpuaTRncUMxMERQMmIxRU9YSVdNMDhUMmhaR1F5NU9tNjl6bmpwTFd5VUgtQ0J3ajA4a3Nwbjl2cy1SY3dtaGFIblk3T3p2OGxsYXZlZU1uWjIwbWJuSW5ZMEpZZWNOTkNTVUpLdUhmbHQ3dlh0VmFDRm5pRDU?oc=5",
+        "summary": "用数字检验2027年医疗AI的12项预测 Pasquale Pillitteri",
+        "source": "GN·AI 医疗产品",
+        "lang": "zh",
+        "published": "2027-01-01T18:45+08:00",
+        "published_ts": 1798800342,
+        "category": "ai_health_product"
+      },
+      {
+        "id": "03e6672ce50a",
+        "title": "AI点名医院的时代，医务人员的辩护权【金妍实的医疗用麻醉药品法律放大镜】 - 매일경제",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPeVVKM2FXSVJuMXQzQ01Jc3Y5WHRRaXMta3pjQ3NaXy1aM256VWJYZnBFMl9uU0s1X3VlbWpsVnZpSi1oMDNIbklhS1JpMjFrb2c?oc=5",
+        "summary": "AI点名医院的时代，医务人员的辩护权【金妍实的医疗用麻醉药品法律放大镜】 매일경제",
+        "source": "GN·院长谈 AI",
+        "lang": "zh",
+        "published": "2027-01-01T15:00+08:00",
+        "published_ts": 1798786800,
+        "category": "ai_health_product"
+      },
+      {
+        "id": "56af1b7ff6b3",
+        "title": "吴侑京食药处处长：“引进终止妊娠药物……利用AI缩短审批时限” - 매일경제",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05a3dNYTBNcFU1VFM2X2t5VXpJdWxQMEhudHFodXZ3UHRzRjlkZDBIbDhHejR2enJ5Z1BNMUZGeGFod01MOXZSeEVjRQ?oc=5",
+        "summary": "吴侑京食药处处长：“引进终止妊娠药物……利用AI缩短审批时限” 매일경제",
+        "source": "GN·AI 医疗产品",
+        "lang": "zh",
+        "published": "2027-01-01T14:36+08:00",
+        "published_ts": 1798785380,
+        "category": "ai_health_product"
+      },
+      {
+        "id": "72d701f2eef4",
+        "title": "医生，我还能活多久？澳洲AI能预测死亡风险，准确率98% - yeeyi",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wVnJyZVJEb3ZMMjJhNE5FN1dUMjVBT3lyLWVwN09ZRFRuYko4VFZjdzFCVWY2YmJyOEdER0JxSGNhNjU5R19wU01ab0VNcUNBbFdUTy13?oc=5",
+        "summary": "医生，我还能活多久？澳洲AI能预测死亡风险，准确率98% yeeyi",
+        "source": "GN·AI 医生应用",
+        "lang": "zh",
+        "published": "2027-01-01T14:34+08:00",
+        "published_ts": 1798785292,
+        "category": "ai_health_product"
+      },
+      {
+        "id": "493c193bf609",
+        "title": "大模型在牙医领域的应用探索：从代码生成到智能诊疗 - Baidu AI Cloud",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zcUNGTDZ6QzhUT2JkcS0zbmJDWHItb19VXzZ3YVdiNEJQa2JHUUVZZ3R1aUtERFdmeFpQenRDN25JRHhxSTl1aWJRcTRKZXM2X2JzS3dSem1ZcEk?oc=5",
+        "summary": "大模型在牙医领域的应用探索：从代码生成到智能诊疗 Baidu AI Cloud",
+        "source": "GN·大模型医疗落地",
+        "lang": "zh",
+        "published": "2027-01-01T14:08+08:00",
+        "published_ts": 1798783700,
+        "category": "ai_health_product"
+      },
+      {
+        "id": "f788d1a52599",
+        "title": "看2027｜艾柯医疗吕怡然：AI变局下综合创新能力成比拼关键 - 新京报",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsUHBSYTNqOHFYOFJ5MDFnZ1Z5czBiNEZwaWl5aDRkRW04QlY2TzFwbHUxdHBOM1Y0V21nNGVJWHRGYnR4SVM0Sl85eHA4dDliaHp6UW56ZlF5alBCQmpLc3RXTU8?oc=5",
+        "summary": "看2027｜艾柯医疗吕怡然：AI变局下综合创新能力成比拼关键 新京报",
+        "source": "GN·AI 医疗产品",
+        "lang": "zh",
+        "published": "2027-01-01T12:53+08:00",
+        "published_ts": 1798779180,
+        "category": "ai_health_product"
+      },
+      {
+        "id": "71364555edfe",
+        "title": "报告首发|2026大健康行业AI品牌心智与GEO表现研究报告 - AgeClub",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Eb1VxMnBpMGxSQTB2clNVeEJiWk4xaDZ0NU1pbzZpQ1Ayak9hcW5ScFhXQU02U3ZNdWN3WGhmV0JkRlJBVElONnZzdFZ6bUE3dER1cg?oc=5",
+        "summary": "报告首发|2026大健康行业AI品牌心智与GEO表现研究报告 AgeClub",
+        "source": "GN·AI 医疗器械",
+        "lang": "zh",
+        "published": "2027-01-01T08:35+08:00",
+        "published_ts": 1798763741,
+        "category": "ai_health_product"
+      },
+      {
+        "id": "683ab93d0561",
+        "title": "临床医生与患者对人工智能（AI）用于心理健康干预的伦理担忧：一项基于开放式情境叙事的定性研究 - 生物通",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2elloYmNXTUNPWU1tS1EzZFVMdlpkRGNmdl9maHozckZYVG03MTgyMXpPUUFNV3NOc2k5dDBWVEJGbWZueUtKdm9NV0hlaUhVTVdVdllwTzJMVTRrQm0yM3Qyc3VhOWQ0Q3ZZMA?oc=5",
+        "summary": "临床医生与患者对人工智能（AI）用于心理健康干预的伦理担忧：一项基于开放式情境叙事的定性研究 生物通",
+        "source": "GN·AI 医生应用",
+        "lang": "zh",
+        "published": "2027-01-01T08:16+08:00",
+        "published_ts": 1798762595,
+        "category": "ai_health_product"
+      },
+      {
+        "id": "8636113ccba9",
+        "title": "华大智造12月31日回应AI医疗话题：与Google Research合作AI变异检测_公司新闻 - 证券之星",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TTkZoQ19lRHFEc0FxdExmSU9pdFJuRWl0d1RHb1R6QXlvTVFSMndyMlNRSTFJV3Y0U0FKVWVOMkhGcUlQMmxrZ2JIQzF1SEFOWnlxSmpVOFlnWFVXMlVBTnZR?oc=5",
+        "summary": "华大智造12月31日回应AI医疗话题：与Google Research合作AI变异检测_公司新闻 证券之星",
+        "source": "GN·AI 影像诊断",
+        "lang": "zh",
+        "published": "2027-01-01T07:05+08:00",
+        "published_ts": 1798758312,
+        "category": "ai_health_product"
+      },
       {
         "id": "da95acf84a17",
         "title": "[新年致辞]韩国食品药品安全处处长Oh Yu-gyeong：“以AI推动审批与审评改革，支持‘K生物’进军全球市场” - 아시아경제",
@@ -347,17 +413,6 @@
         "lang": "zh",
         "published": "2026-12-31T23:01+08:00",
         "published_ts": 1798729260,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "59eea48d854e",
-        "title": "(本站地址 ddys.app 备用 ddys.ai) #机智住院医生生活# 。 ​ - 新浪网",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45TC1QOVUxNkdlek5IYy14UGNabUc0MDlmenR5RUY4akZZZWFWRFJkV052YlU2WkZzSlBQY0M1emJiZFRBdXN2WmpiUDZybUdPSzdzcXM1bjdxZHo2SjM1WldwWQ?oc=5",
-        "summary": "(本站地址 ddys.app 备用 ddys.ai) #机智住院医生生活# 。 ​ 新浪网",
-        "source": "GN·AI 医生应用",
-        "lang": "zh",
-        "published": "2026-12-31T22:28+08:00",
-        "published_ts": 1798727280,
         "category": "ai_health_product"
       },
       {
@@ -372,6 +427,17 @@
         "category": "ai_health_product"
       },
       {
+        "id": "c208054a1bbb",
+        "title": "网络药理学研究新范式：AI工具的效能评估与科研实践指南 - Baidu AI Cloud",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iYWlyUktUd1EtYjdxUTdKSlk0WlY1aTliUjlja1A0cXZJTWo5NmZPb2pjNmlXdm1LeXd4dWxhT0JCajRwcm44S2lfNmIydndUVzNBSHdMelJLUFk?oc=5",
+        "summary": "网络药理学研究新范式：AI工具的效能评估与科研实践指南 Baidu AI Cloud",
+        "source": "GN·AI 医疗产品",
+        "lang": "zh",
+        "published": "2026-12-31T22:08+08:00",
+        "published_ts": 1798726113,
+        "category": "ai_health_product"
+      },
+      {
         "id": "f5f8b01d9ea9",
         "title": "新一代医学影像长程智能体测试基准发布，为影像AI“长程思考”立标尺 - 中国科技网",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16QmJ2RUpaajdWYmRicmlrN2dOR1lxaHBUcmpRYzhaN2pDekV4OWlqV1NwU2tZTGFJc0ZLdzlzZTJIX0c0WXJqWWNCVlBVNE5rcnZkc2t4N3NZcjVQdXNmYWVyemkzUFRlZWtMVV8xdW4?oc=5",
@@ -380,28 +446,6 @@
         "lang": "zh",
         "published": "2026-12-31T20:48+08:00",
         "published_ts": 1798721322,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "017265acea05",
-        "title": "2026浦江医学人工智能大会举行 医学人工智能评测联盟虚拟验证工作组成立 - 新浪网",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zcHNXUzFFOE0yZTdWdEVLZTE0aFB5ZU9WaFdYMllHdXBRYWo4UzdTMmJjQTNmTXBtWlJzQzRmTXdLcDNjQmxDT3p0ek03OUNMSHh6RFBCQ2VVYmZuaTBJYWRyWFZWYTBzSkEzUmZaSmc?oc=5",
-        "summary": "2026浦江医学人工智能大会举行 医学人工智能评测联盟虚拟验证工作组成立 新浪网",
-        "source": "GN·AI 医生应用",
-        "lang": "zh",
-        "published": "2026-12-31T20:06+08:00",
-        "published_ts": 1798718760,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "ad09a34419fe",
-        "title": "当“Aunt Minnie”征遇见人工智能：基于生成式AI与传统文献检索的药物不良反应影像识别研究 - 生物通",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sb29lSXljdXNzd2V3TWtfaFA3ZE0xbVFDX3lGWVZiVVVNQUNWSGJfTnU4dnlrb0JEZ3BJYmZhcjhBYlBncTRhQXZXOEtsYkNIc0tzeVhnTG4wVDJKZmhMRHJvZWpqN1JCMFRJcXFn?oc=5",
-        "summary": "当“Aunt Minnie”征遇见人工智能：基于生成式AI与传统文献检索的药物不良反应影像识别研究 生物通",
-        "source": "GN·AI 影像诊断",
-        "lang": "zh",
-        "published": "2026-12-31T20:05+08:00",
-        "published_ts": 1798718735,
         "category": "ai_health_product"
       },
       {
@@ -416,17 +460,6 @@
         "category": "ai_health_product"
       },
       {
-        "id": "6aa29533fd54",
-        "title": "澳大利亚泌尿外科医生萨曼莎·皮莱用AI公益短片推动尿失禁科普 - 虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YMHZEbVp6RHhIZkRPX3RvVi1GblREVVpKV3VseWpVMmgzN0F5SUJadDdmLUNTenhEVFdSRmVkaExJdVRSUU5NN19idl9JRWZZYU04bw?oc=5",
-        "summary": "澳大利亚泌尿外科医生萨曼莎·皮莱用AI公益短片推动尿失禁科普 虎嗅网",
-        "source": "GN·AI 医生应用",
-        "lang": "zh",
-        "published": "2026-12-31T19:09+08:00",
-        "published_ts": 1798715351,
-        "category": "ai_health_product"
-      },
-      {
         "id": "9c2b4994d654",
         "title": "强联智创®秦岚：AI导管塑形机器人，让复杂手术不再是少数人的专长 | 星医疗•数智医疗 - ByDrug",
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GbGhxbnU1dmJNU2JiVjVUcFBHdmFPRVNXVXU5SFhoZ0kxX0p1U0FkWjJTMEFJYTJvZnNPWVBXUzFlcGZDd1gybVdBSHl4eUo3SVRZb1lrWFpZV1VFRW40SDR6dGVhNzdEZnhHVlRmSG9ncXJ3aXVzaHZKLUtVUQ?oc=5",
@@ -435,17 +468,6 @@
         "lang": "zh",
         "published": "2026-12-31T17:56+08:00",
         "published_ts": 1798710960,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "37cde9a2ec5d",
-        "title": "itc保伦股份智慧医疗整体解决方案，让护理更高效、让就医更有温度 - 凤凰网科技",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBBRld4QjhNTmd4bHBxYWdBcmlCNUhRZ0hiVUttMVR5SGJqaU5jd1k2T05VMi1RWEx1ZGtqZ19wYlpkWnFTaDl4enlBazA?oc=5",
-        "summary": "itc保伦股份智慧医疗整体解决方案，让护理更高效、让就医更有温度 凤凰网科技",
-        "source": "GN·卫健委智慧医疗",
-        "lang": "zh",
-        "published": "2026-12-31T17:55+08:00",
-        "published_ts": 1798710909,
         "category": "ai_health_product"
       },
       {
@@ -482,6 +504,28 @@
         "category": "ai_health_product"
       },
       {
+        "id": "11d7c113a69c",
+        "title": "一块手表串起多条产业链！AI+医疗健康在龙岗跑出创新样板 - huacheng.gz-cmc.com",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbGRFTFpDVTRsYXpNV1NkbDhYcUxndXNnVkJIMVVNaUE2YzdxSVVsOHdWNi1ZWXdpVldrc09hQlRyUm5hYTQ0THpRUUhJTTBaUEZBa096c0g0ZnJnaUxjOEFLY3JXU0tEa3hHUEhGRV80ZVpPSzVyVm5rRlVLRkFpQTZFYktUSEVqQ0E?oc=5",
+        "summary": "一块手表串起多条产业链！AI+医疗健康在龙岗跑出创新样板 huacheng.gz-cmc.com",
+        "source": "GN·AI 医疗产品",
+        "lang": "zh",
+        "published": "2026-12-31T14:30+08:00",
+        "published_ts": 1798698624,
+        "category": "ai_health_product"
+      },
+      {
+        "id": "6c659f99f7b2",
+        "title": "民生样本，年度纪录丨医生有了新搭档，智慧医疗再升级 - Sdu.edu.cn",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96bS14Sk5UT1YtbE41LU8zMW5xSUUwdkxsSG1BTlBublNFSkMxa3RCNGVJemE5S0tCTFF2SlQ4X0VpUEo2SGdBblpBZHlDeWxYdkF6eUtzMUotLWst?oc=5",
+        "summary": "民生样本，年度纪录丨医生有了新搭档，智慧医疗再升级 Sdu.edu.cn",
+        "source": "GN·大模型医疗落地",
+        "lang": "zh",
+        "published": "2026-12-31T14:29+08:00",
+        "published_ts": 1798698546,
+        "category": "ai_health_product"
+      },
+      {
         "id": "9cd808768365",
         "title": "外科医生无奈：以前怕患者瞎查，现在怕AI 查得比我还准|外科医生|患者|AI_新浪新闻 - 新浪网",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90Ymc2SFpWTjNlYXU3MVpSc21LRjNPVEFDZTlpc051Y3FhR2FnaUEtdGdDYVBHU1FTVThRODVlTHJDdWo4OVRqWUpSVzBwWmg5MUJ0eFJxenlYS2RQYkl5Z0NJdw?oc=5",
@@ -501,17 +545,6 @@
         "lang": "zh",
         "published": "2026-12-31T11:49+08:00",
         "published_ts": 1798688969,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "5a7dce9eea2a",
-        "title": "医疗服务概念盘中走强，月之暗面宣布上线“Kimi生命科学”套件丨异动情报 - 证券之星",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oUnJGMlFtUTd5MlI0Zm15elItWTYyQ09jMzhVeWFBLVVRcTVONUI5bTJELWIxVXdhTlUxVHcyZUpUblNuSGQxZnhWdVo4QzZMcnZ2Rm9JclhYbjNqT3J3YQ?oc=5",
-        "summary": "医疗服务概念盘中走强，月之暗面宣布上线“Kimi生命科学”套件丨异动情报 证券之星",
-        "source": "GN·AI 影像诊断",
-        "lang": "zh",
-        "published": "2026-12-31T11:31+08:00",
-        "published_ts": 1798687888,
         "category": "ai_health_product"
       },
       {
@@ -592,14 +625,25 @@
         "category": "ai_health_product"
       },
       {
-        "id": "d1b141af4cd8",
-        "title": "AI赋能医疗 帮扶携手共进——广州医科大学专家开展“人工智能+医疗卫生”专题讲座 - 新浪网",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Da0FrVTFlYmVpTUh5SlpSV0xKR1NtSVVIXzRPRXJVTERzM2dTblFIbm91dHJCTU11VUMzS0lNTmR5RHdTcFNYcjN1SFE4VXE0MF9iUWJjeXA2ZC0xbm5OZENwbnpFenB4LTFxUmtuanZfMVFpMlAzbTlKTkJCd28?oc=5",
-        "summary": "AI赋能医疗 帮扶携手共进——广州医科大学专家开展“人工智能+医疗卫生”专题讲座 新浪网",
-        "source": "GN·卫健委医疗 AI",
+        "id": "85996d037226",
+        "title": "CXO大年！AI制药点火，高CXO含量“159137”跟踪指数年涨13.4%领跑同类，较恒指超额24.55%！ - 雪球",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8weW5zTjRyUDI2NFpkb21mNndsY1lvSkUwdzhjSlhGc251WTNlVFZJejgxZ0hFekNBOVB3LURQTWhPdE1XZlc0Q1VQcG1xQVdSS1JGMWVB?oc=5",
+        "summary": "CXO大年！AI制药点火，高CXO含量“159137”跟踪指数年涨13.4%领跑同类，较恒指超额24.55%！ 雪球",
+        "source": "GN·大模型医疗落地",
         "lang": "zh",
-        "published": "2026-12-30T23:37+08:00",
-        "published_ts": 1798645041,
+        "published": "2026-12-31T00:48+08:00",
+        "published_ts": 1798649280,
+        "category": "ai_health_product"
+      },
+      {
+        "id": "66aaf3d07b56",
+        "title": "航空技术正为智慧医疗铺平道路。 - Vietnam.vn",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41aktOS3cwYWZEdVBBQ09yUm1MTWZBQ1RRVy1feWxFLXNRYlJZTEFUZDBobnBOSThDUlJaOUhEVjJHRWFKQm93UUFfZmFyRHRGeXpRMFNwQVMxNUE2dXNIcVNhdk52cDlnbWlXX0RWUVNsa1RFcldHdjRKYVc4UQ?oc=5",
+        "summary": "航空技术正为智慧医疗铺平道路。 Vietnam.vn",
+        "source": "GN·医院院长 AI",
+        "lang": "zh",
+        "published": "2026-12-30T23:44+08:00",
+        "published_ts": 1798645491,
         "category": "ai_health_product"
       },
       {
@@ -614,6 +658,50 @@
         "category": "ai_health_product"
       },
       {
+        "id": "e8fc87e16458",
+        "title": "2026浦江医学人工智能大会举行 医学人工智能评测联盟虚拟验证工作组成立 - 上海新闻",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0teFJjZUVFYXJIeTREcFpMaUdBeXVraDNHbkh1Q0VCWWN4UmVIRktjdjVYWEZEd1hBLXpVaXNRYjlYd1RGVmhMck4yYmphWS1lRUJDN0k4dWtGQzRKakpsYXpiR01yT0wtN3c3Rg?oc=5",
+        "summary": "2026浦江医学人工智能大会举行 医学人工智能评测联盟虚拟验证工作组成立 上海新闻",
+        "source": "GN·卫健委数字医疗",
+        "lang": "zh",
+        "published": "2026-12-30T21:02+08:00",
+        "published_ts": 1798635720,
+        "category": "ai_health_product"
+      },
+      {
+        "id": "2c71c100fc67",
+        "title": "AI赋能医疗创新，中山医院在2026浦江医学人工智能大会上斩获佳绩_上观新闻 - 上观",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zRW9SbVFuckh4MnBqQV9fRmxtVGNSeXJ3RlhpQVBYRk9IWWE3cVNEejRBUW5JcDZDZW4weDFrdEI4aXp6dmVGU0lVMHJzelBwRjlmM0k2OGc?oc=5",
+        "summary": "AI赋能医疗创新，中山医院在2026浦江医学人工智能大会上斩获佳绩_上观新闻 上观",
+        "source": "GN·院长谈 AI",
+        "lang": "zh",
+        "published": "2026-12-30T20:46+08:00",
+        "published_ts": 1798634790,
+        "category": "ai_health_product"
+      },
+      {
+        "id": "b6965eebdf3e",
+        "title": "2026浦江医学人工智能大会举行 医学人工智能评测联盟虚拟验证工作组成立 - 搜狐网",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQXZjbC1qcWRDU1UxNFNzbFhuMVh1Wmt5UGo1aDVsYnRnSGlHaFhXaWZSckpUWXRlbDNUMDBrVThxLTR3Z0JNMGoxNW9kOGl1dllDd3JWamYzdF9VUmM0cGpiaUtka04tTkpKZmVwbTN4Q0p1dWVxQTM2b2lFYmFvcXRtTEFlOC1B?oc=5",
+        "summary": "2026浦江医学人工智能大会举行 医学人工智能评测联盟虚拟验证工作组成立 搜狐网",
+        "source": "GN·卫健委 AI",
+        "lang": "zh",
+        "published": "2026-12-30T19:55+08:00",
+        "published_ts": 1798631749,
+        "category": "ai_health_product"
+      },
+      {
+        "id": "5b07d886f3c0",
+        "title": "700亿弹药90家独角兽8大核心数据洞察 硅谷顶流VC深度AI投资复盘全解析 - 36Kr",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85RDR0NjhkWGdtVFBLRWR1V2stbUgxaWI4dFZybTEwUDNXYUhOakpGNU1SWngtSU9HMFdtV3gyV0hVT2ttNGxsb1hIZ1Y1Y0JFQ3VV?oc=5",
+        "summary": "700亿弹药90家独角兽8大核心数据洞察 硅谷顶流VC深度AI投资复盘全解析 36Kr",
+        "source": "GN·AI 医疗投资",
+        "lang": "zh",
+        "published": "2026-12-30T19:55+08:00",
+        "published_ts": 1798631700,
+        "category": "ai_health_product"
+      },
+      {
         "id": "846beaf95282",
         "title": "医学多模态大模型技术突破：三维影像解读准确率跃升背后的架构革新 - Baidu AI Cloud",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13RS1QNFMzMnBiRFc3eGJ3ZXNuQVlYZVhUQUVUWksxcDNGUkdndVRMdXZlOTAwSXZ5dEdfUHdHZTVhc3duYllOMnozWlZrSW5uSTk5UnV0d0pKNjg?oc=5",
@@ -625,10 +713,10 @@
         "category": "ai_health_product"
       },
       {
-        "id": "8b7c9e667d9d",
-        "title": "用户一反驳就让步？AI医疗迎来了最大的考验 - 新浪财经",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56Z0xES1RKazllVmwtMHpuSUFfNUZ6VEdFQUdvLTdtX0NHSy1NSzRISnFEMHZlN3EtNC05UllHa3Y4OWlTaWJQOEZtOTZYRzRMNDdyMmhVX0pYLUFqb1U0b09qU2ZIQ2tsSXNZMWN1UQ?oc=5",
-        "summary": "用户一反驳就让步？AI医疗迎来了最大的考验 新浪财经",
+        "id": "f2d26a8cb6f8",
+        "title": "用户一反驳就让步？AI医疗迎来了最大的考验 - 新浪网",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84azBvQ3NUenc4WTQwc0drT3hsbmpRdnhYYnRUb0ZqMDhZSm9LZm5pLXdQRDJ4OEdfNUpNbGhadkV5TzE3TXhYcVM1aG1uY0YzUFRaWW5DTllJTXBkSkJHQ3ZxWG9SR1VoVVdKanNZY3d1QQ?oc=5",
+        "summary": "用户一反驳就让步？AI医疗迎来了最大的考验 新浪网",
         "source": "GN·AI 医疗产品",
         "lang": "zh",
         "published": "2026-12-30T18:35+08:00",
@@ -644,28 +732,6 @@
         "lang": "zh",
         "published": "2026-12-30T18:31+08:00",
         "published_ts": 1798626660,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "d383bed1f549",
-        "title": "人工智能与机器学习在小儿麻醉中的应用：基于文献计量学的全球趋势、合作网络与临床结局图谱分析 - 生物通",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XdEp1SmxoRGNnOVJvcE5zTlZGWjMyb2xVakNtd21yT0pXSkNZTGhVOXhYZzNtQWtnNE1xX2Y0QVdqakUwdHcyY1JlOXZibFpEelNHVlJuSEE1ckY5dDdqN2dzVGwwZVJYNVNZOVdR?oc=5",
-        "summary": "人工智能与机器学习在小儿麻醉中的应用：基于文献计量学的全球趋势、合作网络与临床结局图谱分析 生物通",
-        "source": "GN·AI 影像诊断",
-        "lang": "zh",
-        "published": "2026-12-30T18:09+08:00",
-        "published_ts": 1798625356,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "4566c9016a36",
-        "title": "魏玺教授：深化医工融合与临床协作，推动人工智能赋能肿瘤诊疗- 良医汇 - 肿瘤资讯",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wNDg2bU9ON3E2ZkpGSzFyQmZ4YWczMHh3cXZHRGh3OExJWV95TklvZHFNTDZzV2NTSmNGU2ZjNXR0aFktLVJxZ1BQcXk?oc=5",
-        "summary": "魏玺教授：深化医工融合与临床协作，推动人工智能赋能肿瘤诊疗- 良医汇 肿瘤资讯",
-        "source": "GN·AI 影像诊断",
-        "lang": "zh",
-        "published": "2026-12-30T17:33+08:00",
-        "published_ts": 1798623236,
         "category": "ai_health_product"
       },
       {
@@ -691,17 +757,6 @@
         "category": "ai_health_product"
       },
       {
-        "id": "1b6be40b52fe",
-        "title": "高盛2027年医疗保健精选——人工智能能否引爆生物科技热潮？ - Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNFV4Sm5uWVVBMk14LXEyQ2Q1Tm11bVV0R1FPSDU2UFZ0RE5lOEdCRExQal8zLS1BVVNITlQ2eTJKN1dNQklqSDRsRV9mclZpcVRMbG51cTRFdjdWQ1lwMnpzZ3puN3B0Wl9MNXAtYkU0cXNQekNPV19VdU13Q1hoVTFWN0Rqd3BKdmRzQ0h4Ykx2LXJHVmt5MGQzSDNfVjhrNXN5Y2pyX0hnTWZtc3JOaWc1SUxwQQ?oc=5",
-        "summary": "高盛2027年医疗保健精选——人工智能能否引爆生物科技热潮？ Moomoo",
-        "source": "GN·医疗 AI 上市",
-        "lang": "zh",
-        "published": "2026-12-30T16:29+08:00",
-        "published_ts": 1798619352,
-        "category": "ai_health_product"
-      },
-      {
         "id": "4ccf022e380a",
         "title": "AI阅片0.4秒完成关节炎分级，还能设计手术方案、完成数据脱敏…… - 广州日报新花城",
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVjlHb2c2eW0tdTFrYURINGVvYWJBOVFuTWNSdTl5bktDdzE3ZGdBWHJxTGVZQUZaOEpwQzlNblJHQUdrM2VqYkV6X3dSd1lFMmtmZWdiWkg5d3NOUnVScVJjX2tWLV8zbmY4Sm51QkhfVG1zV2VnaEQyNjVBNW1mODU1d1dCNTN0ekE?oc=5",
@@ -713,14 +768,14 @@
         "category": "ai_health_product"
       },
       {
-        "id": "f18d25415208",
-        "title": "2027年展望| AI制药迎来爆发前夜？Anthropic CEO看好生物科技复兴，高盛精选35只医疗美股- 牛牛圈 - 富途牛牛",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWk9SZVJVVzk0VkFCcGpfX3llVTZRQlpFVlhjYXlhZkRpUlVkLWd1VmNQUU1BRFRhV01YWUlkZV9pNDZKc3hHb0NFZm5kTXB2Z1BXSTh4NzBfQTNHaWRFVE9lMk9QdzFqVU0zNWJmN2FEdV9GU1lGX2lBc3FBUFlCQ3FheTBxdzd5QnZiQ0tRZ2hFRk5UU1RUME9JaG9PTVItVFFDc0ZmWnI?oc=5",
-        "summary": "2027年展望| AI制药迎来爆发前夜？Anthropic CEO看好生物科技复兴，高盛精选35只医疗美股- 牛牛圈 富途牛牛",
-        "source": "GN·医疗 AI 上市",
+        "id": "b5dcadf1cbb8",
+        "title": "AI走进个人健康管理 便利与信任如何平衡？ - 香港01",
+        "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNXzdxVjdkTUtHdDdJYmRWNS1oM2dFUTlRWnI0aHRfanN2QTNoUTNmLVhoZ3hJQVN4N1Uza2VrOElrM215cVBrR1dGbDRDdEhjZG54NkpoRFl0cFhxUWluNDBSaWx4ek1qZDVMTkZESzdqUGRrVE1GYVJaLXJ3djBseGhUay1tNmp1YWRtZnNQbWRmR2xtbFZGbTM1UTBFM3BjYmhnVUR4VS1ReHV5Q0ZWM1V4OE1HMVhFbW54YVhFZmdwSXBJRGtpUzFGekk4d2JDQUdwUTNiRUxGdl80bnhtdG5OdEhiQ1JCSjdVUGVtZWNHSTZTOVM4Y0VibHcwVTQxYnFUQUpuSy0yWmF3Z2pGdGxlcHAyMGw2VGkxTERTeFBjY19XeGlyQTdRQ2RsOFVkS0VHUXdBa2F3LXd2aGRKQmtqMnVIOFJobUE?oc=5",
+        "summary": "AI走进个人健康管理 便利与信任如何平衡？ 香港01",
+        "source": "GN·AI 医生应用",
         "lang": "zh",
-        "published": "2026-12-30T15:21+08:00",
-        "published_ts": 1798615261,
+        "published": "2026-12-30T14:42+08:00",
+        "published_ts": 1798612920,
         "category": "ai_health_product"
       },
       {
@@ -732,6 +787,17 @@
         "lang": "zh",
         "published": "2026-12-30T12:37+08:00",
         "published_ts": 1798605464,
+        "category": "ai_health_product"
+      },
+      {
+        "id": "05e8f6619d33",
+        "title": "AI科普快闪|极致亦可及，优质医疗跨越山海 - 凤凰网",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nVjQybkVYNDlZVWwyTDdhYXBMUDVNTlNIOVZrUmQ4cWYtby1mbk1HMjV6VVFwOUthNHBVTXNUd092b09OdGM2empwdnc?oc=5",
+        "summary": "AI科普快闪|极致亦可及，优质医疗跨越山海 凤凰网",
+        "source": "GN·AI 医疗器械",
+        "lang": "zh",
+        "published": "2026-12-30T11:37+08:00",
+        "published_ts": 1798601846,
         "category": "ai_health_product"
       },
       {
@@ -766,197 +832,44 @@
         "published": "2026-12-30T01:25+08:00",
         "published_ts": 1798565132,
         "category": "ai_health_product"
-      },
-      {
-        "id": "b45cbdea3e31",
-        "title": "业绩下滑不耽误涨停！九安医疗靠AI概念彻底“翻身”？ - 东方财富",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiSVRYc3FEdUhfS1JidzFmNFlZeFdSbWxZelVteGdld3FMVDk4S01SMnoyRmloUFEzeHhuWGJNNnRmVFFZZHVwRnM5NkpDaU12ZU51UnBjV3ZVNUVXOTV4UHM0MA?oc=5",
-        "summary": "业绩下滑不耽误涨停！九安医疗靠AI概念彻底“翻身”？ 东方财富",
-        "source": "GN·AI 医疗产品",
-        "lang": "zh",
-        "published": "2026-12-29T23:32+08:00",
-        "published_ts": 1798558374,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "672ea04a9a4e",
-        "title": "强联智创秦岚：医疗AI可不断拓展疾病救治的边界｜独家专访 - huacheng.gz-cmc.com",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNHhlbVY4WTlKVUt4TFVQS2U2bFNZQnJLVzNsYnR0R0ZMSUloSWQwTFVhSGUzVHBZVlpGc1NMVHFlUDAzYmM1VXFZNEFrRHNZcXZHM2hiSTdCdVlsTlkyN05udHhZMmpGYnRoZHIxWTdwd1hwcFBuYUlEUHpJZGJFLUJTcGxJYlc4eEE?oc=5",
-        "summary": "强联智创秦岚：医疗AI可不断拓展疾病救治的边界｜独家专访 huacheng.gz-cmc.com",
-        "source": "GN·AI 医疗产品",
-        "lang": "zh",
-        "published": "2026-12-29T22:48+08:00",
-        "published_ts": 1798555723,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "37fa085685be",
-        "title": "康众科技：子公司产品入选全国医疗卫生领域人工智能应用项目清单 - 东方财富",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEeGRPTHk0aG1XbkRRMHpVdHhTVkhqX08xNjdjRnFiVGVHY1NvWFFMd2tRVG5KNzNrTTNnQ3B0Y0JkTGVsR19YRkk4MFFMMGg0NGpBQ29vcjNNaVlkamlWeWFKU3BWdw?oc=5",
-        "summary": "康众科技：子公司产品入选全国医疗卫生领域人工智能应用项目清单 东方财富",
-        "source": "GN·AI 医疗产品",
-        "lang": "zh",
-        "published": "2026-12-29T20:26+08:00",
-        "published_ts": 1798547202,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "2af87e813b05",
-        "title": "康众科技：子公司产品入选全国医疗卫生领域人工智能应用项目清单 - 证券之星",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xTEJjdzlWLXdWMU15d1M5YzdMWkRONkxwWWExcC1oTmh4VnBOMEdldWtqWUt1Qkc4NXlUZjRqN0RTTXJNVWUtMDVzRnRmMmxXWWhYZ29wY3ktc19JS3pTSg?oc=5",
-        "summary": "康众科技：子公司产品入选全国医疗卫生领域人工智能应用项目清单 证券之星",
-        "source": "GN·AI 医疗产品",
-        "lang": "zh",
-        "published": "2026-12-29T20:15+08:00",
-        "published_ts": 1798546511,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "525b331e2e5f",
-        "title": "6个开源医疗AI GitHub项目，许可证到底允许什么 - Pasquale Pillitteri",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcWc5bWdET3BGR0FaTGdHTzhBbHhIUFVkWENGaGpGbkRKcC1jdHpqUnI4V3ZrYlEwcWRYRDhNZ2J2MWlEakRVMGZuNWhXQVZIUlpJcUwtZlBzTy1KOEZINnJSZC1HQWRPc3g1ZGhYVlI0X3MwQ0xBWkc4NVQ4bFBTYW4xbFE4MGNkOXNjbURabTNvWlJUNHc?oc=5",
-        "summary": "6个开源医疗AI GitHub项目，许可证到底允许什么 Pasquale Pillitteri",
-        "source": "GN·AI 医疗产品",
-        "lang": "zh",
-        "published": "2026-12-29T16:55+08:00",
-        "published_ts": 1798534549,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "e91ffa7ac6de",
-        "title": "Theori与医院安全协会合作，引入AI安全测试 - remio",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcUxXVEk2S3EzZnZHV0lDemdlclpmdEVEbF9XdFVFN1RGX2taUnJXUGl4Umt5UEllVml2Q19QaTZLMGl2c0FHTXFuWEYzOHY1SlRqMzQzbU03QmRQOVhOV3lIMml6czVLM2lFYk5sc2NFbm1peXdZV3lTRWlSUHdfbUlhVTg?oc=5",
-        "summary": "Theori与医院安全协会合作，引入AI安全测试 remio",
-        "source": "GN·AI 医院采购",
-        "lang": "zh",
-        "published": "2026-12-29T16:36+08:00",
-        "published_ts": 1798533383,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "b50463e0ef2f",
-        "title": "再战商业化：医保“不加价”硬约束下，医学影像AI能否改写旧剧本？ - 凤凰网科技",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xbTE0OU00b1lwdkNpdm0tanZ0Ml9KSkNfMzBTRjdmVVpCR2dfVXBLRkZ3LVF5eVRlNDNUbzdJNDBzSnZLZzBVaXl6SVU?oc=5",
-        "summary": "再战商业化：医保“不加价”硬约束下，医学影像AI能否改写旧剧本？ 凤凰网科技",
-        "source": "GN·AI 影像诊断",
-        "lang": "zh",
-        "published": "2026-12-29T16:30+08:00",
-        "published_ts": 1798533000,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "a4aea222240f",
-        "title": "AI生物医药真正产生价值，还有哪些挑战？ - 凤凰网",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qd1E0YWhsUXR4RU9DdHlwZ3VwRlMzMTFqVk0xZDBTQU1ZSzE4SWp5TGFzYjBUbkcwbE1palMwSzI5MUVZRG0xWkdHNnc?oc=5",
-        "summary": "AI生物医药真正产生价值，还有哪些挑战？ 凤凰网",
-        "source": "GN·AI 医药 IPO",
-        "lang": "zh",
-        "published": "2026-12-29T16:10+08:00",
-        "published_ts": 1798531812,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "acfd9d69eacb",
-        "title": "AI万炁堂的实体服务逻辑 盗龄医生探索大健康服务下沉路径 - 凤凰网",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLX3E5TkxjTkc5bEo0dEpFWW1Ic25fZnFvOXd6Zm5TWHdjdVRRN3MzUmdmTlFya3J0RG9wMTN6U01mUS1aNU9NSjJ0RXJsQktV?oc=5",
-        "summary": "AI万炁堂的实体服务逻辑 盗龄医生探索大健康服务下沉路径 凤凰网",
-        "source": "GN·AI 医生应用",
-        "lang": "zh",
-        "published": "2026-12-29T15:50+08:00",
-        "published_ts": 1798530632,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "10bf77248a9b",
-        "title": "视频丨“医生，你说的怎么和AI不一样” 详解人工智能问诊有何风险 - 新浪新闻_手机新浪网",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mZ2lkYTl2RkkxRFYxMmNSV1k3YUw0SVQtMXpiSS1YTDRHNnF6aERMb3pGdklwRmtaTnBaZEpHbWNRTUVPX2VZNnRkUkY2Q0Y3Qi1fdzVKSzBJV0EyNlpCNC1Dei1rQjM0aDAtclkzNDVseGZkNkE?oc=5",
-        "summary": "视频丨“医生，你说的怎么和AI不一样” 详解人工智能问诊有何风险 新浪新闻_手机新浪网",
-        "source": "GN·AI 医疗产品",
-        "lang": "zh",
-        "published": "2026-12-29T13:52+08:00",
-        "published_ts": 1798523520,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "f7badada5b92",
-        "title": "AI医疗告别概念热，迪安“3+1”数智化战略深耕真实临床场景 - 搜狐网",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRUNXUGltWXM1cVhaeEdVNUkxM0E2dFFZRmpKMjZXMU1BX0Q0LXZMUFhSb0FnUGZGeUJPX2FlUFNOWHFlVG45cUpyWS1pYnhmZlJzQXctQjNXS2ZYVks5RUFqYkU5WjA5TFpSTjdoM28zd0dHbTdNbENGM3duSFhscmg0NzdxX0pQMVlrNERSNVJSNjhKSWh4V0pzOVd3SWUt?oc=5",
-        "summary": "AI医疗告别概念热，迪安“3+1”数智化战略深耕真实临床场景 搜狐网",
-        "source": "GN·AI 医疗产品",
-        "lang": "zh",
-        "published": "2026-12-29T13:36+08:00",
-        "published_ts": 1798522560,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "ba1fa6216563",
-        "title": "海汇医智，研转共生AI 临床研究智能体正式发布 - 凤凰网",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HblE2Wm0zZERNdWxPVjhQaUt4OVh5SzJuR0JaN2hJWWRoRGo4OFJ5MnI0OVZwVFJzMGx1Z2tHYXBRTW9TNWpnTA?oc=5",
-        "summary": "海汇医智，研转共生AI 临床研究智能体正式发布 凤凰网",
-        "source": "GN·智慧医院落地",
-        "lang": "zh",
-        "published": "2026-12-29T11:05+08:00",
-        "published_ts": 1798513523,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "3a020335b5a6",
-        "title": "孤独症早筛关口前移至1岁半 AI助力诊疗新探索 - 中国新闻网",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFb2N1MmJ6S3lWQVhXSmVTQ0V1dWJyX2RBRU9Lb3pzZ3Z1VXFwZEdncl9HVERuMlFydlJpOFBSZTEwcVBRR3c0VFhpdjlwRUt3OG9qaGNQSU9vOGZCdmctRk11aDBtNUMzNE9TRA?oc=5",
-        "summary": "孤独症早筛关口前移至1岁半 AI助力诊疗新探索 中国新闻网",
-        "source": "GN·医院院长 AI",
-        "lang": "zh",
-        "published": "2026-12-29T09:33+08:00",
-        "published_ts": 1798507980,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "785b4e0a0bd6",
-        "title": "蒙城医生开发AI助手ADAMS登上国际空间站测试 - VanPeople",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yaWJWck9SdkM2dThPVXNlVHNfZTlVUlN1NkIyQVVjTmJYTThIYUhnc25PN3E0cGpZTEF1TlFJd3diWERBaU1FV0J2VkkwWUox?oc=5",
-        "summary": "蒙城医生开发AI助手ADAMS登上国际空间站测试 VanPeople",
-        "source": "GN·AI 医生应用",
-        "lang": "zh",
-        "published": "2026-12-29T06:15+08:00",
-        "published_ts": 1798496107,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "525056a5ee3a",
-        "title": "医学影像AI医疗器械实现临床价值的路径- 瑞旭集团 - CIRS Group",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXlCdUVWVEJFaEtaQ04yWnhZVUs3X2J3eGdGTFp5aWhudjNNVTUweTdjR0NsMDB4MTJITm0yZnJpWWtYUWpIVHdiVkU1OU1ZUTRMS0NlYXBMbVJlQzh1OTV1N0VVTUM5el95Y3pLUEliYVRZdmhEYWVJLUUya0tpWmIzLTZFVXhqZHNPby03aEJaYWp3U1psdzN6M0pQRm40ZjR5ci0yTWFyUWM?oc=5",
-        "summary": "医学影像AI医疗器械实现临床价值的路径- 瑞旭集团 CIRS Group",
-        "source": "GN·AI 医疗产品",
-        "lang": "zh",
-        "published": "2026-12-29T05:15+08:00",
-        "published_ts": 1798492529,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "af374e1738a6",
-        "title": "医疗AI工具革新：构建智能化的医疗健康服务生态 - Baidu AI Cloud",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BZEtHc3BsclJRTGZsS2s2RVBodVZqTW5lcFJmcjRxenQ0WkZGWFdiUTRxeTdLMjFyOVBtaVVEQUJ4WVdBaUtLTzRKQlRnSjRiOHpHSWs3X1czbnc?oc=5",
-        "summary": "医疗AI工具革新：构建智能化的医疗健康服务生态 Baidu AI Cloud",
-        "source": "GN·AI 医疗产品",
-        "lang": "zh",
-        "published": "2026-12-29T00:48+08:00",
-        "published_ts": 1798476507,
-        "category": "ai_health_product"
-      },
-      {
-        "id": "c4b7f0304f78",
-        "title": "再战商业化：医保“不加价”硬约束下，医学影像AI能否改写旧剧本？ | AI重塑医疗 - 财联社电报",
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBPeVBwQVJoWEhNQ1dDVnB6a0xtcXVJM19GRFNFYzMyNGl2YWRONHJmZVd6Q2xIcVBuUzE5TVJ0TkxmbVV5Y3c?oc=5",
-        "summary": "再战商业化：医保“不加价”硬约束下，医学影像AI能否改写旧剧本？ | AI重塑医疗 财联社电报",
-        "source": "GN·AI 医疗产品",
-        "lang": "zh",
-        "published": "2026-12-29T00:30+08:00",
-        "published_ts": 1798475400,
-        "category": "ai_health_product"
       }
     ],
-    "ai_health_project": [],
+    "ai_health_project": [
+      {
+        "id": "4bb7cc172e3f",
+        "title": "收官日爆发！网络安全掀涨停潮，516700、562030标的指数飙涨7.5%！AI制药发力，港股通医疗年度大幅跑赢恒指 - 新浪财经",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEpJSldDMWJDSzR5N3hlS0ltalA3Q1dUY2xXc0EtOEZjNHc1Y2R0NnBOSE93UkNrLVQ5cXRzUmlITXVFLWhoNmNOdFlxQ3M5YVZGYjdGbkwtdXcta2R0WEJPNVVGek5YS0d0MXZnNGZYUjZIV2tjNkMySUdlQ0t4LWR2aVFTSzNzNnBpNUg4MXFINWcxdVdweF9NVjZYWF9fZ0dXUw?oc=5",
+        "summary": "收官日爆发！网络安全掀涨停潮，516700、562030标的指数飙涨7.5%！AI制药发力，港股通医疗年度大幅跑赢恒指 新浪财经",
+        "source": "GN·AI 医疗投资",
+        "lang": "zh",
+        "published": "2026-12-31T17:51+08:00",
+        "published_ts": 1798710660,
+        "category": "ai_health_project"
+      },
+      {
+        "id": "c672a400a812",
+        "title": "AI制药订单加速兑现、CXO需求确定性提升，港股通医疗ETF易方达（520850）标的指数盘中涨近2% - 凤凰网",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVElfS3ZVWVFpek9jUGVPaElNR1NaSnc5WWx2VzdOVVN0alNVcHBxcVgwNm5fNGVUeVhRdGhCbElERktwWXpUd3JrOS0?oc=5",
+        "summary": "AI制药订单加速兑现、CXO需求确定性提升，港股通医疗ETF易方达（520850）标的指数盘中涨近2% 凤凰网",
+        "source": "GN·AI 医疗投资",
+        "lang": "zh",
+        "published": "2026-12-29T14:30+08:00",
+        "published_ts": 1798525800,
+        "category": "ai_health_project"
+      }
+    ],
     "ai_health_funding": [
+      {
+        "id": "db746875ba1e",
+        "title": "AI医疗板块12月31日涨2.24%，优刻得领涨，主力资金净流入11.8亿元 - 搜狐网",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1heUIxWUpMNXYxOEwzV0RvZWcxdXlVaDFzWXgzOC1ONzVYNWdTeTA5VWZvVmg4OG5IRTBOeFZ2bFBkN3MxWHkwT0otZ1plRXlBS0lBZ1RB?oc=5",
+        "summary": "AI医疗板块12月31日涨2.24%，优刻得领涨，主力资金净流入11.8亿元 搜狐网",
+        "source": "GN·AI 医疗投资",
+        "lang": "zh",
+        "published": "2026-12-31T17:48+08:00",
+        "published_ts": 1798710492,
+        "category": "ai_health_funding"
+      },
       {
         "id": "d8d8aaa4335e",
         "title": "港股医药强势收官，AI制药领涨，英矽智能涨近11%，港股通创新药ETF汇添富(159570)指数大涨超2%，新版医保商保“双目录”明日起执行 - Jiemian.com",
@@ -980,14 +893,14 @@
         "category": "ai_health_funding"
       },
       {
-        "id": "70797c1009e8",
-        "title": "北大团队创办的AI制药，上市医疗企业投了 - 动脉网",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xS1llWHZyNkV0LU5BQWFTMkhZOGMzSy14S2tEZWV4WlBTS3NLb2s0SzVlRGgycWhGTmYxLU1zTGZiT09wd3Nla1A3UGdnY2VkeDlj?oc=5",
-        "summary": "北大团队创办的AI制药，上市医疗企业投了 动脉网",
-        "source": "GN·医疗 AI 上市",
+        "id": "c8701aba7ee4",
+        "title": "AI医疗板块12月30日跌0.09%，开勒股份领跌，主力资金净流出7.3亿元 - 搜狐网",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRVRhcHV5dUQ3eWE0bjBlYnVBQi1HOGFHb1NGTlFHMDhrZ0xhZ1MyZHpJLWJ3SXQ1UXBTNnlKQUQyb2VoeEE1S01KU3hQOTJwZFBHOHJrTnpJT2JadzRxMVlybXNxdnZxYm9nTEEzUXpIczJ0Vzc3bUZWdmNMYUFLbzdfQlpraG9BbmJkMg?oc=5",
+        "summary": "AI医疗板块12月30日跌0.09%，开勒股份领跌，主力资金净流出7.3亿元 搜狐网",
+        "source": "GN·AI 医疗投资",
         "lang": "zh",
-        "published": "2026-12-30T17:00+08:00",
-        "published_ts": 1798621200,
+        "published": "2026-12-30T17:48+08:00",
+        "published_ts": 1798624105,
         "category": "ai_health_funding"
       },
       {
@@ -995,7 +908,7 @@
         "title": "AI制药攻势再起！晶泰控股涨近10%，合作新药完成I期临床！港股通医疗ETF汇添富(526010)指数涨超1%冲击两连阳 - Jiemian.com",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYdC10MEFEMnNKMlVKN3RyeG55Rnp2M2lTOWFBT3lHQlpZM3ZMWml3YXRVTWhfMV81aUc2dGJxLU93bGh2SUJQZXFOMmYtbGRsVWhlQW02VUs?oc=5",
         "summary": "AI制药攻势再起！晶泰控股涨近10%，合作新药完成I期临床！港股通医疗ETF汇添富(526010)指数涨超1%冲击两连阳 Jiemian.com",
-        "source": "GN·医疗 AI 上市",
+        "source": "GN·AI 医疗投资",
         "lang": "zh",
         "published": "2026-12-30T14:58+08:00",
         "published_ts": 1798613891,
@@ -1010,28 +923,6 @@
         "lang": "zh",
         "published": "2026-12-30T10:27+08:00",
         "published_ts": 1798597642,
-        "category": "ai_health_funding"
-      },
-      {
-        "id": "1324cbc5100b",
-        "title": "超50亿！上市药企扫货AI for Science，复星、东阳光、瀚森都下场了 - ByDrug",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CUC1zYVc0aUNYdTBDWlZCWkRqV255U21nYldxS2NYU05xcnQ4TDFqY3ZPS09QQjNZaFRfTnpOTFp3dE90VVdpeGZneFJveEE4S2NnUW1jSU5QV3o5OTU5U25BdGtYZU9KdVVzVTVocVdWdV96VzQ1ZFY5QkFJQQ?oc=5",
-        "summary": "超50亿！上市药企扫货AI for Science，复星、东阳光、瀚森都下场了 ByDrug",
-        "source": "GN·AI 医疗融资",
-        "lang": "zh",
-        "published": "2026-12-29T18:00+08:00",
-        "published_ts": 1798538400,
-        "category": "ai_health_funding"
-      },
-      {
-        "id": "7ed28efc0d7f",
-        "title": "AI交易承压下的避风港：三只医疗股兼具股息、估值与稳健增长 - 凤凰网",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9McHlJWkc5QWs5aEsySUhVLUZseHlMMUZCc09rRktSa1JKMFJYLUZEa0tENi1tZ0xxNGZkazVOREZ2Z1hRc3VYZTZYeng?oc=5",
-        "summary": "AI交易承压下的避风港：三只医疗股兼具股息、估值与稳健增长 凤凰网",
-        "source": "GN·AI 医疗产品",
-        "lang": "zh",
-        "published": "2026-12-29T08:30+08:00",
-        "published_ts": 1798504234,
         "category": "ai_health_funding"
       }
     ],
@@ -1059,14 +950,14 @@
         "category": "ai_hospital_speech"
       },
       {
-        "id": "82c1ce6b9acf",
-        "title": "21专访丨香港中文大学（深圳）公共政策学院院长郑永年：AI时代的就业政策，要看到年轻人的处境 - 21财经",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONWJuME5mVDNtV185QWp3RXVOYzg5WXJnUGRJa182dFdBQ0JpWHRndDZPZVFNRHF1Q3QxREY4TjZTVFZwSEZvTnZfTktWMGJNQWRUMk5IX1RUdVlPcmdfdzJDbHA4TlpCUlpyOUx4VHljTkIyQURCS0Yyeks3YzFUMy1obw?oc=5",
-        "summary": "21专访丨香港中文大学（深圳）公共政策学院院长郑永年：AI时代的就业政策，要看到年轻人的处境 21财经",
-        "source": "GN·院长讲话 AI",
+        "id": "3eaaa841fdab",
+        "title": "OpenAI年薪超40万美元招募院长 聚焦AI变革与应用 - 中华网",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UMGNrbGJid2dmTXpOZXpYWlBNbmJsMWJDYkk3R3NrZDJiQTRQUHUzbl9DNDZrbTk4RlZBSHFaUjh3dHVGRVk3bmFzNjlKQkxhQXBiNmhXYkNlcEFERklRTnVURE41cXpNTGEycTZn?oc=5",
+        "summary": "OpenAI年薪超40万美元招募院长 聚焦AI变革与应用 中华网",
+        "source": "GN·院长谈 AI",
         "lang": "zh",
-        "published": "2026-12-26T07:00+08:00",
-        "published_ts": 1798239600,
+        "published": "2026-12-25T23:38+08:00",
+        "published_ts": 1798213127,
         "category": "ai_hospital_speech"
       },
       {
@@ -1085,7 +976,7 @@
         "title": "什么信号？OpenAI要办“AI转型学院”，年薪超40万美元招募院长 - 凤凰网",
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHei1nRzQ0QXVuT3dLN2NqNUxnMHR6NDRNeGc3TFN1ZXhScVpLWFBybFpHVVRhV2ROUkZXMHVld3ZwbkVIV2tId3BBRnQ?oc=5",
         "summary": "什么信号？OpenAI要办“AI转型学院”，年薪超40万美元招募院长 凤凰网",
-        "source": "GN·院长讲话 AI",
+        "source": "GN·院长谈 AI",
         "lang": "zh",
         "published": "2026-12-25T08:25+08:00",
         "published_ts": 1798158337,
@@ -1135,17 +1026,6 @@
         "lang": "zh",
         "published": "2026-12-30T14:27+08:00",
         "published_ts": 1798612060,
-        "category": "ai_health_gov_speech"
-      },
-      {
-        "id": "4fe9962f215c",
-        "title": "国家卫健委发布多项新标准，事关医疗AI场景分类、安全治理、核心数据集_医疗人工智能 - 大健康派",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93Ni1tTzR2QjhhLTVMYi1ZTmhoaWpTenpXZ2dUa002V3hhTHlCbjFYSThJdkJtRURHbWpuc0MxXzEtV09PQUtEWjhJNHdyc1hnWTl5bTk1eXdvb1c1NFE?oc=5",
-        "summary": "国家卫健委发布多项新标准，事关医疗AI场景分类、安全治理、核心数据集_医疗人工智能 大健康派",
-        "source": "GN·卫健委 AI",
-        "lang": "zh",
-        "published": "2026-12-24T09:14+08:00",
-        "published_ts": 1798074894,
         "category": "ai_health_gov_speech"
       }
     ]
